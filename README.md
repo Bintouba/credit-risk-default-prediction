@@ -1,4 +1,4 @@
-# Credit Risk Default Prediction
+# Credit Risk Modeling & Probability of Default Estimation
 
 An end-to-end machine learning project for estimating loan default probabilities using historical LendingClub data, with a focus on predictive performance, probability calibration, and model explainability.
 
